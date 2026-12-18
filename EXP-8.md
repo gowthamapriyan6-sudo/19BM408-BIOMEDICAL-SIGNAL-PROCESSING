@@ -32,15 +32,19 @@ Where hd(n) is ideal impulse response.
 # MATLAB CODE :
 
 
-<img width="928" height="1321" alt="WhatsApp Image 2026-12-18 at 9 49 34 PM" src="https://github.com/user-attachments/assets/c50936aa-e12d-47ed-ace2-57961c4106d9" />
+<img width="716" height="1600" alt="WhatsApp Image 2026-12-18 at 9 45 13 PM" src="https://github.com/user-attachments/assets/58f0a94d-800b-4252-a605-f3225840084a" />
 
-<img width="832" height="1474" alt="WhatsApp Image 2026-12-18 at 9 49 35 PM" src="https://github.com/user-attachments/assets/28332a32-4abe-4e75-925f-f99d149ca46a" />
 
+<img width="814" height="1486" alt="WhatsApp Image 2026-12-18 at 9 45 13 PM (1)" src="https://github.com/user-attachments/assets/7ecf4858-cab2-4dd6-8d5f-362d776dcb54" />
+
+
+<img width="837" height="1578" alt="WhatsApp Image 2026-12-18 at 9 45 14 PM" src="https://github.com/user-attachments/assets/ed283105-4a76-4738-bbdd-e510a5e88803" />
 
 # OUTPUT GRAPH :
 
 
-<img width="1056" height="888" alt="WhatsApp Image 2026-12-18 at 9 49 27 PM" src="https://github.com/user-attachments/assets/52852c8d-87b3-4d96-96f4-6002780e66dd" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-18 at 9 44 52 PM" src="https://github.com/user-attachments/assets/58097d46-142a-41c9-8d6b-2241947bcb7a" />
+
 
 # RESULT :
 The FIR filter was designed using Hamming window .
