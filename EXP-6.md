@@ -68,14 +68,17 @@ Plot magnitude and phase response.
 
 # MATLAB CODE :
 
-<img width="794" height="1363" alt="WhatsApp Image 2026-12-18 at 9 30 40 PM" src="https://github.com/user-attachments/assets/fd79cf85-877c-4eb2-855b-b225e329c6d3" />
+<img width="794" height="1363" alt="WhatsApp Image 2026-12-18 at 9 30 40 PM" src="https://github.com/user-attachments/assets/52b54239-ef33-4729-8288-e643acefcbe3" />
 
 
-<img width="803" height="1400" alt="WhatsApp Image 2026-12-18 at 9 30 46 PM" src="https://github.com/user-attachments/assets/f89e9d34-5d1f-4fb4-be52-7a2ffc82e6a2" />
+<img width="803" height="1400" alt="WhatsApp Image 2026-12-18 at 9 30 46 PM" src="https://github.com/user-attachments/assets/0335ef98-dc8d-481f-93c4-c31339061576" />
+
 
 # OUTPUT GRAPH :
 
-<img width="844" height="1578" alt="WhatsApp Image 2026-12-18 at 9 30 36 PM" src="https://github.com/user-attachments/assets/008df169-52fa-4edc-964e-0437d9f3c518" />
+
+<img width="844" height="1578" alt="WhatsApp Image 2026-12-18 at 9 30 36 PM" src="https://github.com/user-attachments/assets/55d413b1-f019-4890-b0bd-a128e0b1df94" />
+
 
 
 # RESULT:
