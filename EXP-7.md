@@ -40,14 +40,16 @@ h(n)=h_d (n)⋅w(n)
 # MATLAB CODE :
 
 
-<img width="794" height="1429" alt="WhatsApp Image 2026-12-18 at 9 36 07 PM" src="https://github.com/user-attachments/assets/2da52700-55bd-44a3-8c53-bafb8adfa700" />
+<img width="888" height="1571" alt="WhatsApp Image 2026-12-18 at 9 39 28 PM (1)" src="https://github.com/user-attachments/assets/1470495c-d00c-4e9c-8116-76766d20a257" />
 
-<img width="772" height="1431" alt="WhatsApp Image 2026-12-18 at 9 36 08 PM" src="https://github.com/user-attachments/assets/b8896414-15d4-497c-b270-1ae141a206d1" />
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-18 at 9 39 29 PM" src="https://github.com/user-attachments/assets/06fbbc97-133f-431e-8c29-63cde89cf496" />
 
 # OUTPUT GRAPH :
 
 
-<img width="748" height="1518" alt="WhatsApp Image 2026-12-18 at 9 36 03 PM" src="https://github.com/user-attachments/assets/5fb65cef-a292-47c2-85e5-790e931831cc" />
+<img width="788" height="1557" alt="WhatsApp Image 2026-12-18 at 9 39 28 PM" src="https://github.com/user-attachments/assets/342b6884-9d16-4fba-9638-b8e6bd3b5cc9" />
+
 
 
 # RESULT :
