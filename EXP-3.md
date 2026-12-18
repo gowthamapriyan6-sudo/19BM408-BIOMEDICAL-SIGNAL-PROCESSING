@@ -49,12 +49,18 @@ Key Features of DIT-FFT :
 7)Stop the program
 
 # MATLAB CODE:
-<img width="847" height="1280" alt="WhatsApp Image 2026-12-18 at 9 12 58 PM" src="https://github.com/user-attachments/assets/6d9837d4-ff8b-475a-8263-2d51bb52fd5c" />
-<img width="668" height="1280" alt="WhatsApp Image 2026-12-18 at 9 12 58 PM (1)" src="https://github.com/user-attachments/assets/14391105-cef6-457d-8c54-2d36f8402557" />
+
+<img width="704" height="1302" alt="WhatsApp Image 2026-12-18 at 9 17 22 PM" src="https://github.com/user-attachments/assets/8465a428-ac54-4a0b-9115-832abfff3507" />
+
+
+<img width="892" height="1599" alt="WhatsApp Image 2026-12-18 at 9 17 30 PM" src="https://github.com/user-attachments/assets/f2b9ef4a-0d41-45b5-aceb-6bd263eb0d9d" />
 
 # OUTPUT GRAPH :
-<img width="1396" height="2748" alt="WhatsApp Image 2026-12-18 at 9 13 01 PM" src="https://github.com/user-attachments/assets/5c405619-36e5-47fe-a7d3-462ddbf59472" />
-<img width="550" height="1280" alt="WhatsApp Image 2026-12-18 at 9 12 57 PM" src="https://github.com/user-attachments/assets/5c6a2bb3-f7a8-4f63-9eb5-927b0a4d5563" />
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-18 at 9 17 31 PM" src="https://github.com/user-attachments/assets/abbd4e10-4efa-4d3c-bc35-af1c31abda66" />
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-18 at 9 17 32 PM" src="https://github.com/user-attachments/assets/86de39f5-239b-497d-9a48-0a931e88c3a4" />
+
 
 # RESULT:
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Time (DIT) FFT algorithm in MATLAB.
